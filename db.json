@@ -1,0 +1,21 @@
+{
+  "signals": [
+    { "id": 1, "ticker": "SBER", "direction": "buy", "source": "Интерфакс", "date": "2026-11-02", "confidence": 78, "status": "Отработан", "note": "Рост чистой прибыли за квартал" },
+    { "id": 2, "ticker": "GAZP", "direction": "sell", "source": "РБК", "date": "2026-11-03", "confidence": 64, "status": "Отработан", "note": "Снижение экспортных поставок" },
+    { "id": 3, "ticker": "LKOH", "direction": "buy", "source": "ТАСС", "date": "2026-11-05", "confidence": 71, "status": "Новый", "note": "" },
+    { "id": 4, "ticker": "YDEX", "direction": "buy", "source": "Telegram-канал", "date": "2026-11-06", "confidence": 55, "status": "Отменён", "note": "Новость опровергнута компанией" },
+    { "id": 5, "ticker": "GMKN", "direction": "sell", "source": "Коммерсантъ", "date": "2026-11-09", "confidence": 82, "status": "Отработан", "note": "Пересмотр дивидендной политики" },
+    { "id": 6, "ticker": "ROSN", "direction": "buy", "source": "Интерфакс", "date": "2026-11-11", "confidence": 60, "status": "Новый", "note": "" },
+    { "id": 7, "ticker": "MTSS", "direction": "sell", "source": "РБК", "date": "2026-11-12", "confidence": 47, "status": "Отменён", "note": "Низкая уверенность, сигнал снят вручную" },
+    { "id": 8, "ticker": "VTBR", "direction": "buy", "source": "ТАСС", "date": "2026-11-16", "confidence": 69, "status": "Отработан", "note": "Объявлен выкуп акций" },
+    { "id": 9, "ticker": "NVTK", "direction": "buy", "source": "Коммерсантъ", "date": "2026-11-18", "confidence": 74, "status": "Новый", "note": "" },
+    { "id": 10, "ticker": "MGNT", "direction": "sell", "source": "Telegram-канал", "date": "2026-11-20", "confidence": 58, "status": "Новый", "note": "" },
+    { "id": 11, "ticker": "AFLT", "direction": "buy", "source": "Интерфакс", "date": "2026-11-23", "confidence": 66, "status": "Отработан", "note": "Рост пассажиропотока" },
+    { "id": 12, "ticker": "CHMF", "direction": "sell", "source": "РБК", "date": "2026-11-25", "confidence": 73, "status": "Новый", "note": "" },
+    { "id": 13, "ticker": "PLZL", "direction": "buy", "source": "ТАСС", "date": "2026-11-27", "confidence": 88, "status": "Новый", "note": "" }
+  ],
+  "users": [
+    { "id": 1, "login": "admin", "password": "admin123", "name": "Администратор" },
+    { "id": 2, "login": "analyst", "password": "analyst123", "name": "Аналитик" }
+  ]
+}
