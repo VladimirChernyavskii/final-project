@@ -103,8 +103,6 @@ function confirmIds(ids, message) {
       :loading="loading"
       :grid="$q.screen.lt.md"
       :no-data-label="loaded ? 'Сигналов нет' : 'Данные не загружены'"
-      no-results-label="Ничего не найдено"
-      rows-per-page-label="Строк на странице"
       flat
       bordered
     >

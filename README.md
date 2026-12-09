@@ -1,24 +1,36 @@
-# Журнал сигналов (final-project)
+# Журнал сигналов
 
-## Install the dependencies
+Итоговый проект курса «Практикум веб-программирования»: журнал торговых сигналов (Vue 3, Quasar, Pinia, Axios, JSON Server).
 
-```bash
-pnpm install
-# or: yarn/npm/bun install
-```
+## Установка зависимостей
 
-### Start the app in development mode (HMR, error reporting, etc.)
+Нужен Node.js 22 или новее.
 
 ```bash
-quasar dev
+npm install
 ```
 
-### Build the app for production
+## Запуск
+
+Нужны два терминала в папке проекта. Сначала запустите сервер API, потом приложение.
+
+Терминал 1 — учебный сервер JSON Server (данные из `db.json`, порт 3000):
 
 ```bash
-quasar build
+npm run api
 ```
 
-### Customize the configuration
+Терминал 2 — приложение Quasar:
 
-See [Configuring quasar.config.js](https://v2.quasar.dev/quasar-cli-vite/quasar-config-file).
+```bash
+npx quasar dev
+```
+
+Приложение откроется по адресу `http://localhost:9000`. Оба терминала должны оставаться открытыми.
+
+## Учебная учётная запись
+
+| Логин | Пароль |
+| --- | --- |
+| admin | admin123 |
+| analyst | analyst123 |
