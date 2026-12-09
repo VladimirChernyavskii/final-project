@@ -2,9 +2,19 @@ const routes = [
   {
     path: '/',
     component: () => import('@/layouts/MainLayout.vue'),
+    meta: { requiresAuth: true },
     children: [
-      { path: '', component: () => import('@/pages/IndexPage.vue') },
-      { path: 'second', component: () => import('@/pages/SecondPage.vue') }
+      { path: '', redirect: { name: 'signals' } },
+      { path: 'signals', name: 'signals', component: () => import('@/pages/SignalsPage.vue') },
+      { path: 'signals/:id', name: 'signal', component: () => import('@/pages/SignalPage.vue') },
+      { path: 'stats', name: 'stats', component: () => import('@/pages/StatsPage.vue') }
+    ],
+  },
+  {
+    path: '/login',
+    component: () => import('@/layouts/LoginLayout.vue'),
+    children: [
+      { path: '', name: 'login', component: () => import('@/pages/LoginPage.vue') }
     ],
   },
 
