@@ -47,7 +47,7 @@ function confirmDelete() {
     ok: { label: 'Удалить', color: 'negative' },
     persistent: true
   }).onOk(async () => {
-    const ok = await store.removeSignal(id)
+    const ok = await store.removeSignals([id])
     if (!ok) {
       $q.notify({ type: 'negative', message: store.error || 'Повторите позже' })
       return

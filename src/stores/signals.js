@@ -75,9 +75,6 @@ export const useSignalsStore = defineStore('signals', () => {
       signals.value = signals.value.map(s => s.id === id ? updated : s)
     })
   }
-  function removeSignal(id) {
-    return removeSignals([id])
-  }
   function removeSignals(ids) {
     return mutate(async () => {
       for (const id of ids) {
@@ -91,6 +88,6 @@ export const useSignalsStore = defineStore('signals', () => {
     signals, loading, saving, loaded, error, busy,
     total, buyCount, sellCount, averageConfidence, highConfidenceCount,
     countByStatus, countBySource, bestSignal,
-    loadSignals, addSignal, updateSignal, removeSignal, removeSignals
+    loadSignals, addSignal, updateSignal, removeSignals
   }
 })
